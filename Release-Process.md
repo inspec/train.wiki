@@ -1,4 +1,4 @@
-## Rough Draft:
+# Release Process:
 
 * View https://github.com/inspec/train/releases to see if there are tags that are not promoted (ie, they don't have release notes attached and there is a "Show N newer tags" above the latest release).
 
